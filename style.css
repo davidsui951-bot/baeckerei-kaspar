@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: #FBF6EE;
+  color: #3D2B1F;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: #8A6F4E;
+  text-transform: lowercase;
+  margin-bottom: 12px;
+}
+
+/* Navigation */
+.nav {
+  border-bottom: 1px solid #E4D9C4;
+  padding: 18px 6%;
+}
+
+.nav-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 20px;
+  font-size: 14px;
+  color: #6B5843;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #3D2B1F;
+}
+
+/* Hero */
+.hero {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 64px 6% 56px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: #6B5843;
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+.btn {
+  display: inline-block;
+  background: #5B7A4F;
+  color: #FBF6EE;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.btn:hover {
+  background: #4C6941;
+}
+
+/* Products */
+.products {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 6% 48px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.product {
+  background: #F3EADA;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.product h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.product p {
+  font-size: 13px;
+  color: #6B5843;
+}
+
+/* Info grid */
+.info-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  border-top: 1px solid #E4D9C4;
+}
+
+.info-block {
+  padding: 28px 6%;
+}
+
+.info-block-border {
+  border-left: 1px solid #E4D9C4;
+}
+
+@media (max-width: 600px) {
+  .info-block-border {
+    border-left: none;
+    border-top: 1px solid #E4D9C4;
+  }
+}
+
+.info-text {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 24px 6% 40px;
+  font-size: 12px;
+  color: #8A6F4E;
+}
